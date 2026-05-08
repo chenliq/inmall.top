@@ -1,0 +1,57 @@
+#!/usr/bin/env php
+<?php
+
+use app\service\Env;
+use Symfony\Component\Console\Application;
+
+function env(string $key = null, mixed $default = null): mixed
+{
+    return Env::get($key, $default);
+}
+
+require __DIR__ . '/vendor/autoload.php';
+
+Env::load(__DIR__ . '/.env');
+
+require_once __DIR__ . '/support/bootstrap.php';
+
+$application = new Application();
+
+function registerCommands(Application $application, $dir = null)
+{
+    $dir = $dir ? : 'app/command/*';
+    $argv = $_SERVER['argv'] ?? [];
+    if (count($argv) > 1) {
+        $list = false;
+    } else {
+        $list = true;
+    }
+    foreach (glob($dir) as $filename) {
+        if (is_file($filename) && !str_ends_with($filename, '.php')) {
+            continue;
+        }
+        $class = strtr($filename, ['//' => '\\', '/' => '\\', '.php' => '']);
+        if (!$list && $argv[1] && is_file($filename)) {
+            $reflectionClass = new ReflectionClass($class);
+            $attributes = $reflectionClass->getAttributes();
+            foreach ($attributes as $attribute) {
+                if ($attribute->getName() == 'Symfony\Component\Console\Attribute\AsCommand') {
+                    $name = $attribute->newInstance()->name ?? '';
+                    $names = explode('|', $name);
+                    if (!in_array($argv[1], $names)) {
+                        continue 2;
+                    }
+                }
+            }
+        }
+        if (is_dir($filename)) {
+            registerCommands($application, $filename . '/*');
+        } else {
+            $application->add(new $class());
+        }
+    }
+}
+
+registerCommands($application);
+
+$application->run();

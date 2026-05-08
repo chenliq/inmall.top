@@ -1,0 +1,15 @@
+#!/usr/bin/env php
+<?php
+
+use app\service\Env;
+
+function env(string $key = null, mixed $default = null): mixed
+{
+    return Env::get($key, $default);
+}
+
+require_once __DIR__ . '/vendor/autoload.php';
+
+Env::load(__DIR__ . '/.env');
+
+support\App::run();

@@ -1,0 +1,84 @@
+{
+  "name": "inmall/inmall",
+  "type": "project",
+  "keywords": [
+    "high performance",
+    "http service"
+  ],
+  "homepage": "https://www.workerman.net",
+  "license": "MIT",
+  "description": "High performance HTTP Service Framework.",
+  "authors": [
+    {
+      "name": "walkor",
+      "email": "walkor@workerman.net",
+      "homepage": "https://www.workerman.net",
+      "role": "Developer"
+    }
+  ],
+  "support": {
+    "email": "walkor@workerman.net",
+    "issues": "https://github.com/walkor/webman/issues",
+    "forum": "https://wenda.workerman.net/",
+    "wiki": "https://workerman.net/doc/webman",
+    "source": "https://github.com/walkor/webman"
+  },
+  "require": {
+    "php": ">=8.4",
+    "workerman/webman-framework": "^2",
+    "workerman/crontab": "^1.0",
+    "webman/console": "^1.3",
+    "webman/database": "^2.1",
+    "webman/gateway-worker": "^1.0",
+    "webman/rate-limiter": "^1.1",
+    "webman/redis": "^2.1",
+    "monolog/monolog": "^2.0",
+    "illuminate/database": "^10.48",
+    "illuminate/pagination": "^10.48",
+    "illuminate/events": "^10.48",
+    "illuminate/redis": "^10.48",
+    "doctrine/orm": "^3.2",
+    "doctrine/annotations": "^2.0",
+    "symfony/console": "^7.1",
+    "symfony/http-foundation": "^7.1",
+    "symfony/translation": "^6.4",
+    "symfony/var-dumper": "^6.4",
+    "psr/container": "^2.0",
+    "php-di/php-di": "^7.0",
+    "phpoption/phpoption": "^1.9",
+    "spomky-labs/otphp": "^11.3",
+    "akbv/php-skype": "^3.1",
+    "phpspec/php-diff": "^1.1",
+    "ramsey/uuid": "^4.7",
+    "kirkbushell/eloquence": "^11.0",
+    "respect/validation": "^2.3",
+    "bacon/bacon-qr-code": "^3.0",
+    "revolt/event-loop": "^1.0"
+  },
+  "suggest": {
+    "ext-event": "For better performance. "
+  },
+  "autoload": {
+    "psr-4": {
+      "": "./",
+      "app\\": "./app",
+      "App\\": "./app",
+      "support\\": "./support",
+      "app\\View\\Components\\": "./app/view/components"
+    },
+    "files": [
+      "./support/helpers.php"
+    ]
+  },
+  "scripts": {
+    "post-package-install": [
+      "support\\Plugin::install"
+    ],
+    "post-package-update": [
+      "support\\Plugin::install"
+    ],
+    "pre-package-uninstall": [
+      "support\\Plugin::uninstall"
+    ]
+  }
+}

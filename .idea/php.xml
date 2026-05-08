@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="MessDetectorOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PHPCSFixerOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PHPCodeSnifferOptionsConfiguration">
+    <option name="highlightLevel" value="WARNING" />
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PhpIncludePathManager">
+    <include_path>
+      <path value="$PROJECT_DIR$/php/vendor/revolt/event-loop" />
+      <path value="$PROJECT_DIR$/php/vendor/psr/simple-cache" />
+      <path value="$PROJECT_DIR$/php/vendor/voku/portable-ascii" />
+      <path value="$PROJECT_DIR$/php/vendor/psr/cache" />
+      <path value="$PROJECT_DIR$/php/vendor/psr/clock" />
+      <path value="$PROJECT_DIR$/php/vendor/psr/container" />
+      <path value="$PROJECT_DIR$/php/vendor/dasprid/enum" />
+      <path value="$PROJECT_DIR$/php/vendor/psr/log" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/console" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/var-exporter" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/finder" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/deprecation-contracts" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/polyfill-php84" />
+      <path value="$PROJECT_DIR$/php/vendor/hashids/hashids" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/http-client" />
+      <path value="$PROJECT_DIR$/php/vendor/paragonie/constant_time_encoding" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/http-client-contracts" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/var-dumper" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/polyfill-intl-normalizer" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/http-foundation" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/polyfill-intl-grapheme" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/translation-contracts" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/polyfill-ctype" />
+      <path value="$PROJECT_DIR$/php/vendor/webman/database" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/polyfill-php80" />
+      <path value="$PROJECT_DIR$/php/vendor/webman/gateway-worker" />
+      <path value="$PROJECT_DIR$/php/vendor/webman/rate-limiter" />
+      <path value="$PROJECT_DIR$/php/vendor/laravel/serializable-closure" />
+      <path value="$PROJECT_DIR$/php/vendor/webman/console" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/translation" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/service-contracts" />
+      <path value="$PROJECT_DIR$/php/vendor/webman/redis" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/string" />
+      <path value="$PROJECT_DIR$/php/vendor/symfony/polyfill-mbstring" />
+      <path value="$PROJECT_DIR$/php/vendor/phpoption/phpoption" />
+      <path value="$PROJECT_DIR$/php/vendor/workerman/webman-framework" />
+      <path value="$PROJECT_DIR$/php/vendor/workerman/coroutine" />
+      <path value="$PROJECT_DIR$/php/vendor/workerman/crontab" />
+      <path value="$PROJECT_DIR$/php/vendor/workerman/gateway-worker" />
+      <path value="$PROJECT_DIR$/php/vendor/workerman/workerman" />
+      <path value="$PROJECT_DIR$/php/vendor/spomky-labs/otphp" />
+      <path value="$PROJECT_DIR$/php/vendor/akbv/php-skype" />
+      <path value="$PROJECT_DIR$/php/vendor/monolog/monolog" />
+      <path value="$PROJECT_DIR$/php/vendor/phpspec/php-diff" />
+      <path value="$PROJECT_DIR$/php/vendor/nesbot/carbon" />
+      <path value="$PROJECT_DIR$/php/vendor/brick/math" />
+      <path value="$PROJECT_DIR$/php/vendor/ramsey/collection" />
+      <path value="$PROJECT_DIR$/php/vendor/bacon/bacon-qr-code" />
+      <path value="$PROJECT_DIR$/php/vendor/ramsey/uuid" />
+      <path value="$PROJECT_DIR$/php/vendor/doctrine/persistence" />
+      <path value="$PROJECT_DIR$/php/vendor/doctrine/event-manager" />
+      <path value="$PROJECT_DIR$/php/vendor/respect/stringifier" />
+      <path value="$PROJECT_DIR$/php/vendor/respect/validation" />
+      <path value="$PROJECT_DIR$/php/vendor/doctrine/deprecations" />
+      <path value="$PROJECT_DIR$/php/vendor/doctrine/instantiator" />
+      <path value="$PROJECT_DIR$/php/vendor/doctrine/inflector" />
+      <path value="$PROJECT_DIR$/php/vendor/doctrine/collections" />
+      <path value="$PROJECT_DIR$/php/vendor/doctrine/annotations" />
+      <path value="$PROJECT_DIR$/php/vendor/kirkbushell/eloquence" />
+      <path value="$PROJECT_DIR$/php/vendor/doctrine/orm" />
+      <path value="$PROJECT_DIR$/php/vendor/doctrine/dbal" />
+      <path value="$PROJECT_DIR$/php/vendor/doctrine/lexer" />
+      <path value="$PROJECT_DIR$/php/vendor/nikic/fast-route" />
+      <path value="$PROJECT_DIR$/php/vendor/illuminate/database" />
+      <path value="$PROJECT_DIR$/php/vendor/illuminate/bus" />
+      <path value="$PROJECT_DIR$/php/vendor/carbonphp/carbon-doctrine-types" />
+      <path value="$PROJECT_DIR$/php/vendor/illuminate/macroable" />
+      <path value="$PROJECT_DIR$/php/vendor/illuminate/container" />
+      <path value="$PROJECT_DIR$/php/vendor/php-di/invoker" />
+      <path value="$PROJECT_DIR$/php/vendor/illuminate/collections" />
+      <path value="$PROJECT_DIR$/php/vendor/php-di/php-di" />
+      <path value="$PROJECT_DIR$/php/vendor/illuminate/pagination" />
+      <path value="$PROJECT_DIR$/php/vendor/illuminate/events" />
+      <path value="$PROJECT_DIR$/php/vendor/composer" />
+      <path value="$PROJECT_DIR$/php/vendor/illuminate/contracts" />
+      <path value="$PROJECT_DIR$/php/vendor/illuminate/support" />
+      <path value="$PROJECT_DIR$/php/vendor/illuminate/redis" />
+      <path value="$PROJECT_DIR$/php/vendor/hanneskod/classtools" />
+      <path value="$PROJECT_DIR$/php/vendor/illuminate/pipeline" />
+      <path value="$PROJECT_DIR$/php/vendor/illuminate/conditionable" />
+    </include_path>
+  </component>
+  <component name="PhpProjectSharedConfiguration" php_language_level="8.4" />
+  <component name="PhpStanOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+  <component name="PsalmOptionsConfiguration">
+    <option name="transferred" value="true" />
+  </component>
+</project>
